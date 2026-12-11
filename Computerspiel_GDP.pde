@@ -11,4 +11,4 @@ void setup() {
 void draw() {
   image(korb, 422, 406, 180, 150);
 }
-Hallo
+
